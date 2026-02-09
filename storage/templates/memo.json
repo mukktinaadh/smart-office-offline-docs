@@ -1,0 +1,17 @@
+{
+  "id": "memo",
+  "name": "Internal Memo",
+  "content": {
+    "ops": [
+      { "insert": "To: ", "attributes": { "bold": true } },
+      { "insert": "[Recipient]\n" },
+      { "insert": "From: ", "attributes": { "bold": true } },
+      { "insert": "[Sender]\n" },
+      { "insert": "Date: ", "attributes": { "bold": true } },
+      { "insert": "{{DATE}}\n" },
+      { "insert": "Subject: ", "attributes": { "bold": true } },
+      { "insert": "[Subject Line]\n\n" },
+      { "insert": "[Body content starts here]\n" }
+    ]
+  }
+}
